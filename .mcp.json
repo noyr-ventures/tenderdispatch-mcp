@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tenderdispatch": {
+      "url": "https://tenderdispatch.com/mcp"
+    }
+  }
+}
